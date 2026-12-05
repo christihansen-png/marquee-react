@@ -693,9 +693,8 @@ MEDIA
   .details__poster {
     max-width: 350px;
   }
-  
+
   .footer__links {
     gap: 8px;
   }
-
 }

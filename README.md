@@ -4,7 +4,7 @@
 
 Marquee is a movie search app built with React. Search any movie title, sort the results, and click any poster to see the full details: plot, rating, runtime, genre, director, and cast.
 
- **Live site:** _coming soon_
+🔗 **Live site:** [marquee-react.vercel.app](https://marquee-react.vercel.app/)
 
 ---
 
