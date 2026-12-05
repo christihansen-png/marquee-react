@@ -573,6 +573,7 @@ FOOTER
 
 .footer__links {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 16px;
   margin-top: 16px;
@@ -692,4 +693,9 @@ MEDIA
   .details__poster {
     max-width: 350px;
   }
+  
+  .footer__links {
+    gap: 8px;
+  }
+
 }
