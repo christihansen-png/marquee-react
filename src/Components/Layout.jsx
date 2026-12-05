@@ -29,6 +29,9 @@ const Layout = () => {
           <div>
           <a href="https://christi-flix.vercel.app" target="_blank" className="footer__link-flix" rel="noopener noreferrer">ChristiFlix</a>
           </div>
+          <div>
+           <a href="https://christi-plus.vercel.app" target="_blank" className="footer__link-plus" rel="noopener noreferrer">Christi+</a>
+          </div>
         </div>
         <p className="footer__rights" >© 2026 BeautifulYouWebStudio 🦋 All rights reserved.</p>
       </footer>

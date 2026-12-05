@@ -1,16 +1,43 @@
-# React + Vite
+# 🎬 Marquee
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Find the movies to fit your mood.**
 
-Currently, two official plugins are available:
+Marquee is a movie search app built with React. Search any movie title, sort the results, and click any poster to see the full details: plot, rating, runtime, genre, director, and cast.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ **Live site:** _coming soon_
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Movie search** powered by the OMDb API
+- **Sorting** by title (A to Z, Z to A) and by year (newest or oldest)
+- **Movie Details page** with full info for each movie, and a back button
+- **Clickable posters** and "View Details" links using React Router
+- **Skeleton loading cards** while movies load
+- **Poster fallback** so missing or broken posters show a clean placeholder
+- **Fully responsive** layout for desktop, tablet, and mobile
+- **Custom branding:** a marquee-sign logo, a wine and silver color theme, and smooth hover animations
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Built With
+
+- React (Vite)
+- React Router
+- Axios
+- OMDb API
+- CSS (custom properties, Flexbox, Grid, keyframe animations)
+
+---
+
+## Run It Locally
+
+```bash
+git clone https://github.com/christihansen-png/marquee-react.git
+cd marquee-react
+npm install
+npm run dev
+```
+
+Then open
